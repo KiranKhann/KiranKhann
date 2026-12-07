@@ -66,11 +66,11 @@ AI Lead with **5+ years of experience** designing and deploying multi-tenant ent
 | | Project | What it is | Updated |
 |:-:|:--|:--|:--|
 | 📓 | **[DS5007-Extractive-QA-SQuAD](https://github.com/KiranKhann/DS5007-Extractive-QA-SQuAD)** | Transformer-based extractive QA on SQuAD 1.1: Transformer from scratch vs fine-tuned DistilBERT vs sliding windows (DS5007 NLP Assignment 2) | 2 weeks ago |
-| 📓 | **[karachi-road-segmentation](https://github.com/KiranKhann/karachi-road-segmentation)** | UNet/UNet++ segmentation framework + Cityscapes-trained SegFormer/Mask2Former evaluated on Karachi road scenes, with privacy-preserving pipeline and CVPR 2025 / ICML 2024 survey | 3 weeks ago |
+| 📓 | **[karachi-road-segmentation](https://github.com/KiranKhann/karachi-road-segmentation)** | UNet/UNet++ segmentation framework + Cityscapes-trained SegFormer/Mask2Former evaluated on Karachi road scenes, with privacy-preserving pipeline and CVPR 2025 / ICML 2024 survey | 4 weeks ago |
 | 📓 | **[urdu-sarcasm-detection](https://github.com/KiranKhann/urdu-sarcasm-detection)** | Urdu sarcasm detection with emoji semantics (DS5007 NLP, Fall 2026, Assignment 1) | 7 weeks ago |
 | 🌐 | **[Portfolio](https://github.com/KiranKhann/Portfolio)** | My Personal Portfolio | 3 months ago |
 
-<sub>🤖 This list updates itself every day through a GitHub Action · last refresh 06 Dec 2026, 13:25 PKT</sub>
+<sub>🤖 This list updates itself every day through a GitHub Action · last refresh 07 Dec 2026, 14:17 PKT</sub>
 <!-- LATEST:END -->
 
 ## 🚀 Major Projects
